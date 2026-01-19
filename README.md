@@ -44,6 +44,10 @@
 
 Flutter : `3.38`
 
+## 构建 Windows 版本
+
+有关 Windows 版本的详细构建和安装指南（包含使用 GitHub Actions 进行云端构建的方法），请参阅 [INSTALL_WINDOWS.md](INSTALL_WINDOWS.md)。
+
 ## 参考及引用
 
 [AllLive](https://github.com/xiaoyaocz/AllLive) `本项目的C#版，有兴趣可以看看`
