@@ -46,14 +46,7 @@ Flutter : `3.38`
 
 ## 构建 Windows 版本
 
-1. 确保已安装 Flutter 并配置好 Windows 开发环境（安装了 Visual Studio 和 C++ 负载）。
-2. 在 PowerShell 中运行 `build_windows.ps1` 脚本。
-   ```powershell
-   ./build_windows.ps1
-   ```
-3. 编译输出将在根目录的 `Release` 文件夹中。
-
-或者，您可以 Fork 本仓库并使用 **Windows Release** GitHub Action 自动构建和打包应用程序。
+有关 Windows 版本的详细构建和安装指南（包含使用 GitHub Actions 进行云端构建的方法），请参阅 [INSTALL_WINDOWS.md](INSTALL_WINDOWS.md)。
 
 ## 参考及引用
 
